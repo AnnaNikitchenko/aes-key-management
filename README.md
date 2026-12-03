@@ -27,11 +27,3 @@ python -m pytest -q
 - **Сумісність.** Формати стартової заготовки мають іншу структуру. За наявності власних старих даних збережіть початкове сховище та розшифруйте дані старою версією перед перенесенням у новий формат. Порожній JSON із додатка для запуску не потрібен.
 
 Після помилки цілісності застосунок не записує відкриті дані. AES-GCM захищає вміст і заголовок, однак розмір файла й ID ключа залишаються видимими. Для перевірки ключових сценаріїв використовуйте `python -m pytest -v`.
-
-## Джерела
-
-- [FIPS 197 — Advanced Encryption Standard](https://csrc.nist.gov/pubs/fips/197/final)
-- [NIST SP 800-38A — Block Cipher Modes](https://csrc.nist.gov/pubs/sp/800/38/a/final)
-- [NIST SP 800-38D — GCM and GMAC](https://csrc.nist.gov/pubs/sp/800/38/d/final)
-- [NIST SP 800-57 Part 1 Rev. 5 — Key Management](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final)
-- [cryptography — AESGCM](https://cryptography.io/en/latest/hazmat/primitives/aead/#cryptography.hazmat.primitives.ciphers.aead.AESGCM)
